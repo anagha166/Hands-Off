@@ -6,6 +6,8 @@ Hands Off started while making tiramisu and scrolling through the recipe on a Ma
 
 The default hand motions are a starting point. Point to scroll, make a fist and move it sideways to change steps, and move a fist up to start or pause the timer. If those motions do not fit your kitchen, record your own. The hand icon walks through scroll, next step, previous step, and the timer, and Hands Off remembers what you saved.
 
+![Hands Off prototype showing the first tiramisu step](docs/hands-off-prototype.png)
+
 ## Run
 
 ```bash
